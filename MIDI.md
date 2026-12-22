@@ -11,9 +11,9 @@
   2. Touch the knob, fader or button on the screen.
   3. Move the controller's knob.
 
-  The mapping is saved in a profile per controller ([CONTROLLERS.md](https://github.com/hugelton/Fune/blob/main/docs/CONTROLLERS.md)).
-
 <img src="images/zero_midi_learn.png" width="320" alt="Learn: touch a value, then move the controller" title="Learn: touch a value, then move the controller">
+
+  The mapping is saved in a profile per controller ([CONTROLLERS.md](https://github.com/hugelton/Fune/blob/main/docs/CONTROLLERS.md)).
 
 ---
 ← [Settings](Settings) · [Ableton Link](Ableton-Link) →

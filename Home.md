@@ -12,6 +12,8 @@ A mixer with two effect buses sits over all the tracks. Songs and presets are sa
 The screens show no instructions. A key that does something is drawn as a keycap, so this guide is where the handling is written down. It is
 written for the FM-1 first. The computer, the Cardputer Zero and handhelds with a pad are covered at the end.
 
+There is nothing to install to try it: Fune also runs in the browser, at [hugelton.com/fune/app](https://hugelton.com/fune/app/).
+
 ## The guide
 
 - [Controls](Controls)

@@ -24,7 +24,7 @@ scene 3, four bars). After the last entry comes its end, *Stop* or *Loop*.
 - **Play it, then keep it**: everything you launch after PLAY is remembered with its bars. SONG's tool **Take** makes
   that the chain.
 
-SONG's tools (GLO held + SELECT): Insert (the scene playing, before the entry in hand), Duplicate, Delete, Take, Store (what
+SONG's tools (HOME held + SAVE): Insert (the scene playing, before the entry in hand), Duplicate, Delete, Take, Store (what
 plays now, into the entry's scene), Dynamite (the chain, or the chain and every scene) and Undo.
 
 <img src="images/fm1_song.png" width="320" alt="SONG: the chain of scenes" title="SONG: the chain of scenes"> <img src="images/fm1_song_tools.png" width="320" alt="SONG's tools" title="SONG's tools">

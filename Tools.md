@@ -1,4 +1,4 @@
-A page button held + SELECT opens that page's tools and picks a row; let go, and the list stays open. On SEQ, holding the button for half a second opens them as well.
+HOME held + SAVE opens the tools of the page in hand and picks a row with SELECT; HOME let go, the list stays open. A page without tools (ENV, LFO, ARP) does nothing.
 - K1–K4 set the tool's values. You hear the result at once.
 - SAVE does it; HOME lets it go (the list's foot shows both keys). OCT+ / OCT- stay the octave.
 
@@ -10,10 +10,9 @@ PRESETS turn let go). Keep REC held with HOME (0.6 s) to go one step forward aga
 undo, REC blinks. The FM-1 keeps the last 32 steps, the other devices 256. A tool, a take and a PRESETS turn keep the whole track,
 one at a time: undoing past an older one stops there.
 
-A page button held for a moment (SEL, FX, EDIT) raises a strip from the bottom of the screen: the SELECT key, an arrow, and
-the pictures of the tools SELECT would open. GLO held shows the scenes and mutes instead.
+<img src="images/fm1_roll_tools.png" width="320" alt="ROLL's tools" title="ROLL's tools"> <img src="images/fm1_tools_values.png" width="320" alt="A tool's values" title="A tool's values">
 
-<img src="images/fm1_roll_tools.png" width="320" alt="ROLL's tools" title="ROLL's tools"> <img src="images/fm1_tools_values.png" width="320" alt="A tool's values" title="A tool's values"> <img src="images/fm1_synth_held_strip.png" width="320" alt="A page button held: the strip of its tools" title="A page button held: the strip of its tools">
+GLO held for a moment raises a strip from the bottom of the screen with the scenes and mutes; FX held, Live FX's keys.
 
 ---
 ← [Effects](Effects) · [Saving](Saving) →

@@ -1,3 +1,6 @@
+The web app is Fune in the browser, at **[hugelton.com/fune/app](https://hugelton.com/fune/app/)**: nothing to install. It plays
+songs made on an FM-1, with more on the screen at once.
+
 The pages have the same names as everywhere else, in words: Home, Seq (Roll, Step), Sound, Edit, Env, LFO, FX, Arp, Glo. On a computer
 or a tablet the header has a tab for each (Arp is in the page list), the page you are on lit in the track's colour; a phone's header
 holds Glo, Seq and Home and the rest are in the page list (Pages, in the right column). The speaker mark in the header is
